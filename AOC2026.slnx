@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AOC2026/AOC2026.csproj" />
+  <Project Path="Generator/Generator.csproj" />
+</Solution>
