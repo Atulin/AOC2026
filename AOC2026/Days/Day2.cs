@@ -27,13 +27,13 @@ public class Day2 : BaseDay
 		AnsiConsole.Write(tree);
 		AnsiConsole.MarkupLineInterpolated($"Total distance: [bold]{distance}[/]");
 
+		// Part 2
+		
 		var groups = data
 			.Where(ch => Lookup.ContainsKey(ch))
 			.GroupBy(ch => ch)
 			.OrderByDescending(g => (Lookup[g.Key] % 6 -1 + 6) % 6 + 1)
 			.SelectMany(g => g);
-		
-		// Part 2
 		
 		var rearranged = new string(groups.ToArray());
 		
