@@ -1,4 +1,3 @@
-using System.Collections.Immutable;
 using DayListGenerator;
 using Spectre.Console;
 
@@ -39,6 +38,8 @@ public sealed class Day1 : BaseDay
 	        AnsiConsole.MarkupLineInterpolated($"[red]{mostCommon[0]}[/] × [green]{mostCommon[1]}[/] × [blue]{mostCommon[2]}[/] = [bold yellow]{mostCommon[0] * mostCommon[1] * mostCommon[2]}[/]");
         }
 
+        // Part 2
+        
         {
 	        var valuesFromLowest = values
 		        .OrderBy(kvp => kvp.Value)
